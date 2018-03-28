@@ -1,5 +1,5 @@
-## List of verified "PulseSensor.com" sources: for the Real & Original PulseSensor.
-Thanks for your support! Be from us, or our friends below.  
+### List of verified "PulseSensor.com" sources for the Real & Original PulseSensor. 
+### Find Certified Hardware Below.  Buy from Us or our friends. Thanks for your support! 
 ### [last updated March 2018]
 
 
