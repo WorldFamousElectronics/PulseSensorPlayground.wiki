@@ -50,6 +50,6 @@ Depending on where you live, we generally send people here:
 |<img src="https://cdn.shopify.com/s/files/1/0100/6632/files/7002937_b52c58ec-4dfb-4068-996f-8028d98d9fa3_32x32.png?v=1491756732"> | https://www.amazon.co.uk/dp/B01CPP4QM0  |
 | <img src="https://cdn.sparkfun.com/r/92-92/assets/parts/7/5/5/9/11574-01.jpg" width="32"> SparkFun  | https://www.sparkfun.com/products/11574d  |
 |<img src="https://cdn-shop.adafruit.com/static/adafruit_favicon.svg" width="32"> Adafruit | https://www.adafruit.com/product/1093  |
-| <img src="https://cdn.shopify.com/s/files/1/0174/1800/t/44/assets/favicon.png?6770617898231080219" width="32">  | https://shop.pimoroni.com/products/pulse-sensor-amped  |
+| <img src="https://www.digikey.com/-/media/Images/Header/logo_dk.png?la=en-US&ts=5b6b81dc-74b3-428d-8251-c96efbebec89" width="32"> Digikey | https://www.digikey.com/products/en?FV=ffecf6c4d  |
 |<img src="https://cdn.shopify.com/s/files/1/0100/6632/files/7002937_b52c58ec-4dfb-4068-996f-8028d98d9fa3_32x32.png?v=1491756732"> | https://www.amazon.co.uk/dp/B01CPP4QM0  |
-| <img src="view-source:https://www.digikey.com/-/media/Images/Header/logo_dk.png?la=en-US&ts=5b6b81dc-74b3-428d-8251-c96efbebec89" width="32"> Digikey  | https://www.digikey.com/products/en?FV=ffecf6c4d  |
+| <img src="https://www.digikey.com/-/media/Images/Header/logo_dk.png?la=en-US&ts=5b6b81dc-74b3-428d-8251-c96efbebec89" width="32"> Digikey  | https://www.digikey.com/products/en?FV=ffecf6c4d  |
