@@ -52,4 +52,4 @@ Depending on where you live, we generally send people here:
 |<img src="https://cdn-shop.adafruit.com/static/adafruit_favicon.svg" width="32"> Adafruit | https://www.adafruit.com/product/1093  |
 | <img src="https://www.digikey.com/-/media/Images/Header/logo_dk.png?la=en-US&ts=5b6b81dc-74b3-428d-8251-c96efbebec89" width="32"> Digikey | https://www.digikey.com/products/en?FV=ffecf6c4d  |
 |<img src="https://cdn.shopify.com/s/files/1/0100/6632/files/7002937_b52c58ec-4dfb-4068-996f-8028d98d9fa3_32x32.png?v=1491756732"> | https://www.amazon.co.uk/dp/B01CPP4QM0  |
-| <img src="https://www.digikey.com/-/media/Images/Header/logo_dk.png?la=en-US&ts=5b6b81dc-74b3-428d-8251-c96efbebec89" width="32"> Digikey  | https://www.digikey.com/products/en?FV=ffecf6c4d  |
+| <img src="view-source:https://www.mouser.com/favicon.ico" width="32"> Mouser  | https://www.mouser.com/ProductDetail/SparkFun/SEN-11574?qs=sGAEpiMZZMuWWq7rhECaKcXdnWujU8JPnPT5q3L8psQ%3d  |
