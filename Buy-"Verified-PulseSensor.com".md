@@ -16,4 +16,4 @@
 | <img src="https://www.mouser.com/favicon.ico" width="32"> Mouser  | https://www.mouser.com/ProductDetail/SparkFun/SEN-11574?qs=sGAEpiMZZMuWWq7rhECaKcXdnWujU8JPnPT5q3L8psQ%3d  |
 
 
-#### [last updated Oct 2018 ]
+#### [ last updated Oct 2018 ]
