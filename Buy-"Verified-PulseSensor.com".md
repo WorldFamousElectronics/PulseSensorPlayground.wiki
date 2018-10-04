@@ -1,6 +1,5 @@
 ## List of verified "PulseSensor.com" sources for the Real & Original PulseSensor. 
-### Buy from Us, or our friends. Thanks for your support! 
-#### [last updated March 2018 ]
+## [last updated Oct 2018 ]
 
 
 
