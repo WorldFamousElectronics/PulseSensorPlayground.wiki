@@ -10,4 +10,4 @@ Buy from [SparkFun](https://www.sparkfun.com/pulse-sensor.html) or [Adafruit](ht
 
 ## Education & Bulk
 
-[Request a bulk quote](https://pulsesensor.com/pages/school-bulk-orders). 50-piece minimum, in increments of 25. We’ll reply by email.
+[Request a bulk quote](https://pulsesensor.com/pages/school-bulk-orders). 50-kit minimum, in increments of 25 kits. We’ll reply by email.
